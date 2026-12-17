@@ -1,0 +1,18 @@
+package com.example.shipyard.security;
+
+/** Minimal validation helper; real deployments should use a secret manager. */
+public final class ApiKeyValidator {
+    private ApiKeyValidator() {
+    }
+
+    public static boolean isConfigured(String apiKey) {
+        return apiKey != null && !apiKey.isBlank();
+    }
+
+    public static String requireConfigured(String apiKey) {
+        if (!isConfigured(apiKey)) {
+            throw new IllegalStateException("Partner API key is not configured");
+        }
+        return apiKey;
+    }
+}
