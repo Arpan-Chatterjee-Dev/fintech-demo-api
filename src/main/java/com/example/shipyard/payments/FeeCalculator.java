@@ -8,7 +8,7 @@ public final class FeeCalculator {
     private static final BigDecimal DEFAULT_RATE = new BigDecimal("0.018");
 
     public long calculateFeePaise(long amountPaise) {
-        System.out.println("Hi")
+        System.out.println("Hi");
         return calculateFeePaise(amountPaise, DEFAULT_RATE);
     }
 
