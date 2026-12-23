@@ -10,4 +10,5 @@ public record Payout(String merchantId, long amountPaise) {
             throw new IllegalArgumentException("Payout amount must be positive");
         }
     }
+    System.out.println("Hi"+" "+merchantId);
 }
