@@ -2,6 +2,7 @@ package com.example.shipyard.payments;
 
 /** Immutable payout request, expressed in paise. */
 public record Payout(String merchantId, long amountPaise) {
+     System.out.println("hi");
     public Payout {
         if (merchantId == null || merchantId.isBlank()) {
             throw new IllegalArgumentException("Merchant ID is required");
