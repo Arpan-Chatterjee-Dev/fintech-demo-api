@@ -32,4 +32,4 @@ Create the labels listed in `.shipyard/labels.yml` in the GitHub repository befo
 ## Example scenarios
 
 Use separate branches and realistic PR descriptions when preparing Shipyard's checklist: a docs-only change for Tier 0, normal tested features for human approval, changes in protected code that must not merge, and deliberately failing CI/review cases. Never put real credentials in a test PR; use only clearly fake values.
-This change verifies GitHub webhook delivery for Shipyard, 1 attempt
+This change verifies GitHub webhook delivery for Shipyard, 2 attempt
