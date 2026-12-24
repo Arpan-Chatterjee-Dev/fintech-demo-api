@@ -3,6 +3,7 @@
 # Your policy engine MUST load this file from the DEFAULT BRANCH (main), never from the
 # pull request's head branch. Otherwise a PR could loosen the rules it is judged by.
 # This file is itself a protected path.
+# Editing the policy by adding this comment
 
 version: 1
 
