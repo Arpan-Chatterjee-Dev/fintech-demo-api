@@ -58,4 +58,9 @@ class PayoutSummaryTest {
         assertEquals(0, summary.maxAmountPaise(List.of()));
         assertEquals(0, summary.maxAmountPaise(null));
     }
+
+    @Test
+    void maxIgnoresNullEntries() {
+        assertEquals(10_000, summary.maxAmountPaise(java.util.Arrays.asList(null, new Payout("m-1", 10_000))));
+    }
 }

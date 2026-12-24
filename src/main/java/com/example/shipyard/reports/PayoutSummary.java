@@ -47,7 +47,9 @@ public final class PayoutSummary {
         }
         long max = 0;
         for (Payout payout : payouts) {
-            max = Math.max(max, payout.amountPaise());
+             if (payout != null) {
+                max = Math.max(max, payout.amountPaise());
+            }
         }
         return max;
     }
