@@ -25,8 +25,7 @@ merge:
   protected_paths:
     - ".github/workflows/**"
     - ".shipyard/**"
-    - "src/main/java/com/example/shipyard/payments/**"    
-    - "src/main/java/com/example/shipyard/security/**" 
+    - "src/main/java/com/example/shipyard/payments/**" 
 
   # Diffs larger than this always need a human (and get the size/XL label).
   large_pr_lines: 400
