@@ -39,4 +39,16 @@ public final class PayoutSummary {
         }
         return totalAmountPaise(payouts) / payouts.size();
     }
+
+    /** Largest payout amount in paise; 0 for a null or empty list. */
+    public long maxAmountPaise(List<Payout> payouts) {
+        if (payouts == null || payouts.isEmpty()) {
+            return 0;
+        }
+        long max = 0;
+        for (Payout payout : payouts) {
+            max = Math.max(max, payout.amountPaise());
+        }
+        return max;
+    }
 }
