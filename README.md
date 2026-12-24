@@ -1,6 +1,6 @@
 # Shipyard Java Demo
 
-A small merchant payout codebase intended to serve as Shipyard's public target repository. It is deliberately compact but has real fee and payout logic, a security-sensitive configuration helper, and JUnit tests across multiple files. This codebase is just a demo codebase to run the multiagent devops tool.
+A small merchant payout codebase intended to serve as Shipyard's public target repository. It is deliberately compact but has real fee and payout logic, a security-sensitive configuration helper, and JUnit tests across multiple files. This codebase is just a demo codebase to run the multiagent devops tool built using langgraph.
 
 ## Requirements
 
