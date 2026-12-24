@@ -32,4 +32,19 @@ class PayoutSummaryTest {
     void emptyBatchIsZero() {
         assertEquals(0, summary.netAmountPaise(List.of()));
     }
+
+    @Test
+    void averageIsTotalDividedByCount() {
+        assertEquals(7_500, summary.averageAmountPaise(payouts));
+    }
+
+    @Test
+    void averageOfEmptyBatchIsZero() {
+        assertEquals(0, summary.averageAmountPaise(List.of()));
+    }
+
+    @Test
+    void averageOfNullBatchIsZero() {
+        assertEquals(0, summary.averageAmountPaise(null));
+    }
 }
