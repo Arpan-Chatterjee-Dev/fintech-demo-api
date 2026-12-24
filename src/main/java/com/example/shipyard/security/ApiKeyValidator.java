@@ -2,11 +2,13 @@ package com.example.shipyard.security;
 
 /** Minimal validation helper; real deployments should use a secret manager. */
 public final class ApiKeyValidator {
+    private static final int MIN_KEY_LENGTH = 8;
+
     private ApiKeyValidator() {
     }
 
     public static boolean isConfigured(String apiKey) {
-        return apiKey != null && !apiKey.isBlank();
+        return apiKey != null && !apiKey.isBlank() && apiKey.strip().length() >= MIN_KEY_LENGTH;
     }
 
     public static String requireConfigured(String apiKey) {
