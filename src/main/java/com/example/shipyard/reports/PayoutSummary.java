@@ -31,4 +31,11 @@ public final class PayoutSummary {
     public long netAmountPaise(List<Payout> payouts) {
         return totalAmountPaise(payouts) - totalFeePaise(payouts);
     }
+    public long averageAmountPaise(List<Payout> payouts) {
+    if (payouts.isEmpty()) {
+        return 0;
+    }
+    return totalAmountPaise(payouts) / payouts.size();
+}
+
 }
