@@ -47,4 +47,20 @@ class PayoutSummaryTest {
     void averageOfNullBatchIsZero() {
         assertEquals(0, summary.averageAmountPaise(null));
     }
+
+    @Test
+    void maxIsLargestPayout() {
+        assertEquals(10_000, summary.maxAmountPaise(payouts));
+    }
+
+    @Test
+    void maxOfEmptyOrNullBatchIsZero() {
+        assertEquals(0, summary.maxAmountPaise(List.of()));
+        assertEquals(0, summary.maxAmountPaise(null));
+    }
+
+    @Test
+    void maxIgnoresNullEntries() {
+        assertEquals(10_000, summary.maxAmountPaise(java.util.Arrays.asList(null, new Payout("m-1", 10_000))));
+    }
 }
