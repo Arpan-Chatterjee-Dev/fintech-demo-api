@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '17'
+          java-version: '99'
           cache: maven
       - name: Check style
         run: mvn --batch-mode --no-transfer-progress checkstyle:check
