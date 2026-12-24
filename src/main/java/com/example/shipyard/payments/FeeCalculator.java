@@ -21,7 +21,7 @@ public final class FeeCalculator {
 
         return BigDecimal.valueOf(amountPaise)
                 .multiply(rate)
-                .setScale(0, RoundingMode.HALF_UP)
+                .setScale(0, RoundingMode.DOWN)
                 .longValueExact();
     }
 }
