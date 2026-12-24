@@ -31,4 +31,12 @@ public final class PayoutSummary {
     public long netAmountPaise(List<Payout> payouts) {
         return totalAmountPaise(payouts) - totalFeePaise(payouts);
     }
+
+    /** Average payout amount in paise, rounded down; 0 for a null or empty list. */
+    public long averageAmountPaise(List<Payout> payouts) {
+        if (payouts == null || payouts.isEmpty()) {
+            return 0;
+        }
+        return totalAmountPaise(payouts) / payouts.size();
+    }
 }
