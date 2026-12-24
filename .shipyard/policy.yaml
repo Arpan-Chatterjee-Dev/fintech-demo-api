@@ -22,6 +22,7 @@ merge:
   # Tier 2: the agent never merges a PR that touches these, even with green CI and a clean review.
   # Keep the first two as they are. Replace the two examples with AT LEAST TWO sensitive
   # folders or files from YOUR repo (auth, payments, database migrations, config, ...).
+  #Updated protected path
   protected_paths:
     - ".github/workflows/**"
     - ".shipyard/**"
