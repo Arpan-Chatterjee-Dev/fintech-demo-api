@@ -4,7 +4,12 @@ package com.example.shipyard.security;
 public final class ApiKeyValidator {
     private ApiKeyValidator() {
     }
-
+    /**
+     * Checks that an API key is present and not blank.
+     *
+     * @param apiKey the key to check, may be null
+     * @return true if the key is non-null and has a non-whitespace character
+     */
     public static boolean isConfigured(String apiKey) {
         return apiKey != null && !apiKey.isBlank();
     }
